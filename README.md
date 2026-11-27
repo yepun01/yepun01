@@ -1,51 +1,41 @@
-# Sofiane Chardonnay — Forward Deployed Engineering & Applied AI
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-banniere-sombre.png">
+  <img src="assets/github-banniere-clair.png" alt="Sofiane Chardonnay, Forward Deployed Engineer and AI developer: I wire AI into the tools you already use, all the way to go-live" width="100%">
+</picture>
 
-**TypeScript & Python · Paris · Available now for freelance and full-time opportunities**
+# Sofiane Chardonnay
 
-I build software that connects AI capabilities to practical workflows: product interfaces, existing services, persistent data and deterministic validation. I’m looking for Forward Deployed Engineer opportunities where understanding the problem and integrating the solution matter as much as the model.
+**Forward Deployed Engineer · AI developer, freelance. I wire AI into the tools you already use, all the way to go-live.**
 
-My background combines internal engineering at ETNA, personal AI projects and systems development in a team of four.
+A Forward Deployed Engineer is a developer who works inside your team. I learn how you work, wire AI into your tools and data, and stay until it runs on your side. Paris, on site or remote. French and English.
 
-## Selected work
+## How I work
 
-### TheTeacher — AI tutoring connected to learner activity
+1. **Immersion.** I work with the people who do the job, on site or remote, to see where AI really helps.
+2. **Prototype.** In your stack, on a sample you choose or on fictitious data that looks like yours.
+3. **Go-live.** Per-person permissions, human approval of sensitive actions, an audit log, tests of the journeys that matter.
+4. **Handover.** Code and documentation are assigned to you in writing, in the quote. Your team takes over.
 
-A useful tutor needs context about the exercise and the learner’s work, not just conversation history.
+## MCP, an open standard
 
-I built a personal learning prototype combining authored lessons, visual worlds, browser-based Python execution and an AI tutor. I integrated streamed responses, authentication, conversation persistence and structured lesson/world context. Deterministic checks evaluate supported programming goals separately from the tutor’s explanations; regression tests exercise starter programs and reference solutions.
+MCP (Model Context Protocol) is an open standard: Claude, ChatGPT and Mistral's Le Chat all connect to an MCP server. On my latest engagement, the connection was tested end to end with Claude Code.
 
-**Stack:** Next.js, TypeScript, OpenRouter, PostgreSQL, Drizzle and Cloudflare Workers.
+## Other work
 
-[Public overview, screenshots and demo link](https://github.com/yepun01/theteacher) · Application source private.
+**[TheTeacher](https://github.com/yepun01/theteacher)**, personal project with a live demo. An AI tutor that reads the simulation state through tools, not the source code, and asks its next question from the result. Student code runs in an isolated Worker, off the main origin, with a per-request content security policy and a fresh nonce. Next.js on Cloudflare Workers.
 
-### ETNA — product integration and AI-assisted content workflows
+## Working together
 
-DiveIn aimed to bring scattered course material and help requests into one experience. I built the sign-in integration and La Poissonnerie’s help-request queue end to end, then reworked the frontend, built a video catalog and connected course pages to existing teaching resources. I also integrated and tested a colleague’s quiz.
+| Offer | Scope | Price |
+|---|---|---|
+| Diagnostic + demo | 3 days | €1,350 excl. VAT; one day (€450) is deducted if the next step is signed within 60 days |
+| Read-only MCP connector for one of your tools | Up to 5 actions, 6 days over 2 weeks | €2,700 excl. VAT |
+| Embedded agent proof of concept | 10 working days, success criteria written up front | €4,500 excl. VAT |
+| Your product in Claude, ChatGPT and Le Chat, for SaaS vendors | A public MCP server for your customers, with OAuth, per-account permissions, an audit log and tests | From €6,750 excl. VAT (15 days), on quote |
+| Staff augmentation, direct or white-label for agencies | By the day | €450 per day; agency rate on request |
 
-The help queue reached students in a partial rollout; the video catalog and frontend redesign were not deployed. The queue’s limited uptake highlighted a practical constraint: students in the same room as instructors often preferred asking directly.
+I work in your repositories and environments. Code and documentation are assigned to you in writing, in the quote.
 
-Separately, I built an AI-assisted slide-production workflow covering prompt checks, asynchronous generation, export and resource-index updates, with resumable runs and human review before release.
+First step: a free 30-minute scoping call. Write to me on [Malt](https://www.malt.fr/profile/sofianechardonnay) or [LinkedIn](https://www.linkedin.com/in/sofianechardonnay).
 
-### TheCoach — AI-generated workouts with explicit constraints
-
-Personal project, in development. The goal is to make athlete preferences and constraints affect the workout actually saved and served, rather than merely acknowledged in chat.
-
-I’m building a system where the model proposes exercises and doses, a deterministic engine checks admissibility, and accepted prescriptions are persisted. Bounded tool loops and explicit rejection reasons connect generation to application behavior; opening a saved plan does not trigger regeneration.
-
-**Stack:** TypeScript, Hono, PostgreSQL, OpenRouter and Expo/React Native. Current work focuses on personalization and evaluation.
-
-### Decked Out — algorithms, backend and game engine
-
-A four-person Epitech project for creating card games through a visual editor. I was responsible for the TypeScript algorithms, backend and game engine, connecting game execution with authentication, multiplayer state and storage.
-
-The platform combines an Electron/React editor, a Node.js backend and a Godot runtime, with PostgreSQL, Redis and WebSockets.
-
-[Public project presentation](https://github.com/yepun01/deckedout-project-Readme) · Implementation repositories private.
-
-## Engineering focus
-
-- **Applied AI:** tool calling, streaming, structured context, deterministic validation.
-- **Integration:** authentication, APIs, relational data and content workflows.
-- **Delivery foundations:** full-stack TypeScript/Python, browser/mobile interfaces and automated tests.
-
-[Contact on LinkedIn](https://linkedin.com/in/sofianechardonnay)
+Epitech Programme Grande École (RNCP level 7, Master's level) and a dual degree with Beijing Jiaotong University. French sole proprietorship (micro-entreprise) with an active SIRET.
