@@ -24,18 +24,4 @@ MCP (Model Context Protocol) is an open standard: Claude, ChatGPT and Mistral's 
 
 **[TheTeacher](https://github.com/yepun01/theteacher)**, personal project with a live demo. An AI tutor that reads the simulation state through tools, not the source code, and asks its next question from the result. Student code runs in an isolated Worker, off the main origin, with a per-request content security policy and a fresh nonce. Next.js on Cloudflare Workers.
 
-## Working together
-
-| Offer | Scope | Price |
-|---|---|---|
-| Diagnostic + demo | 3 days | €1,350 excl. VAT; one day (€450) is deducted if the next step is signed within 60 days |
-| Read-only MCP connector for one of your tools | Up to 5 actions, 6 days over 2 weeks | €2,700 excl. VAT |
-| Embedded agent proof of concept | 10 working days, success criteria written up front | €4,500 excl. VAT |
-| Your product in Claude, ChatGPT and Le Chat, for SaaS vendors | A public MCP server for your customers, with OAuth, per-account permissions, an audit log and tests | From €6,750 excl. VAT (15 days), on quote |
-| Staff augmentation, direct or white-label for agencies | By the day | €450 per day; agency rate on request |
-
-I work in your repositories and environments. Code and documentation are assigned to you in writing, in the quote.
-
-First step: a free 30-minute scoping call. Write to me on [Malt](https://www.malt.fr/profile/sofianechardonnay) or [LinkedIn](https://www.linkedin.com/in/sofianechardonnay).
-
 Epitech Programme Grande École (RNCP level 7, Master's level) and a dual degree with Beijing Jiaotong University. French sole proprietorship (micro-entreprise) with an active SIRET.
